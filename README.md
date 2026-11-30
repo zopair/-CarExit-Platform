@@ -68,3 +68,7 @@ No automated unit/browser test suite was present in the reviewed tree. The Pages
 Project authorship and attribution: **Aly Hussein Zopair (علي حسين زبير ALY HUSSEIN ZOPAIR)**.
 
 This attribution does not create a software license or make the financial calculations legal, accounting, lending, or investment advice.
+
+---
+
+**Ownership certificate:** [ZOP-2026-022](https://zopair.github.io/product-ownership/certificate.html?no=ZOP-2026-022) — this work is recorded in the public ownership register at <https://zopair.github.io/product-ownership/>.
